@@ -20,13 +20,13 @@ To do so, I am signing this object:
       "username": "lhuang16"
     },
     "merkle_root": {
-      "ctime": 1797302697,
-      "hash": "a93e63559648161131e35e60908df9a081246979f2c0cec013b908bb78d1211de7f10e9de76d08cf7dff989b48f2e65c3e69b2895f2cbb2125d8d2e58e33dec2",
-      "hash_meta": "e49e8343ee20a43317c8958e48f71937bdac10c0ad03c9e56878ce1533a849d2",
-      "seqno": 27934527
+      "ctime": 1797302762,
+      "hash": "c791242ff706573467f4e522b9d250cd33500bd715c054f2f3e3b75071539f1b50814244238c426cae85b9c926a68c19385d91f1cd08a143cde5377ce7406fa4",
+      "hash_meta": "c4c6e5d52593b93ea7128ebba55217160ec833b35f81daf0b1e37eded61cd5cc",
+      "seqno": 27934528
     },
     "service": {
-      "entropy": "qDDJW28BbfspgmJm4J3ED5Lg",
+      "entropy": "xkpkvM0qbfQpXDTCpWX8wZI+",
       "hostname": "lucashuangdev.vercel.app",
       "protocol": "https:"
     },
@@ -37,16 +37,16 @@ To do so, I am signing this object:
     "name": "keybase.io go client",
     "version": "6.6.3"
   },
-  "ctime": 1797302760,
+  "ctime": 1797302796,
   "expire_in": 504576000,
-  "prev": "fed8d9f42d912aba1ad149bea4d75a3a840a2022007d06c304ad514348d22eb2",
-  "seqno": 6,
+  "prev": "d110cf9cd7328aecb573eebc1937cfd8c5ccf0c57251dcc77516637ec36ccbea",
+  "seqno": 7,
   "tag": "signature"
 }
 
 which yields the signature:
 
-hKRib2R5hqhkZXRhY2hlZMOpaGFzaF90eXBlCqNrZXnEIwEgjMms6hsrPXP2AwQtbaWUSaYOq/C4WPs7uRznYJNd/QYKp3BheWxvYWTESpcCBsQg/tjZ9C2RKroa0Um+pNdaOoQKICIAfQbDBK1RQ0jSLrLEICTqSGZcGah57OHtRva9xoM5cnXcNArptlTg/mB1It8kAgHCo3NpZ8RA4HhBjt71+KFA+k/+PQV0vdAG282jWzL4/O/wFWvvA/JEXHmwzu7jrIcM7lIa/O5MZZfld7+Tyh74/YZIQqooDahzaWdfdHlwZSCkaGFzaIKkdHlwZQildmFsdWXEIIYxnShra0k01212ISsF5kHNLiNWBvzLlDUW3rpf+zPoo3RhZ80CAqd2ZXJzaW9uAQ==
+hKRib2R5hqhkZXRhY2hlZMOpaGFzaF90eXBlCqNrZXnEIwEgjMms6hsrPXP2AwQtbaWUSaYOq/C4WPs7uRznYJNd/QYKp3BheWxvYWTESpcCB8Qg0RDPnNcyiuy1c+68GTfP2MXM8MVyUdzHdRZjfsNsy+rEIElaCmmy+UaJ4II/VrhljsmKEZ/jJ3aLkFMuvmUkII8PAgHCo3NpZ8RAyIhTfFEWN7y7Po+mpFr2DVVKGt1PBoAfkB+U22J6dPavxAvySfLnYnn5JiuLhBodYRL+8ASNCLouVPAnRtTgAqhzaWdfdHlwZSCkaGFzaIKkdHlwZQildmFsdWXEIOYeo/nxn3YA6q2DRITcICECpgtXxjhVCYvN49vyAJEZo3RhZ80CAqd2ZXJzaW9uAQ==
 
 And finally, I am proving ownership of this host by posting or
 appending to this document.
