@@ -1,0 +1,56 @@
+==================================================================
+https://keybase.io/lhuang16
+--------------------------------------------------------------------
+
+I hereby claim:
+
+  * I am an admin of https://lucashuangdev.vercel.app
+  * I am lhuang16 (https://keybase.io/lhuang16) on keybase.
+  * I have a public key ASCMyazqGys9c_YDBC1tpZRJpg6r8LhY-zu5HOdgk139Bgo
+
+To do so, I am signing this object:
+
+{
+  "body": {
+    "key": {
+      "eldest_kid": "01208cc9acea1b2b3d73f603042d6da59449a60eabf0b858fb3bb91ce760935dfd060a",
+      "host": "keybase.io",
+      "kid": "01208cc9acea1b2b3d73f603042d6da59449a60eabf0b858fb3bb91ce760935dfd060a",
+      "uid": "07308b1428d1775e573cdf1b903bed19",
+      "username": "lhuang16"
+    },
+    "merkle_root": {
+      "ctime": 1797302697,
+      "hash": "a93e63559648161131e35e60908df9a081246979f2c0cec013b908bb78d1211de7f10e9de76d08cf7dff989b48f2e65c3e69b2895f2cbb2125d8d2e58e33dec2",
+      "hash_meta": "e49e8343ee20a43317c8958e48f71937bdac10c0ad03c9e56878ce1533a849d2",
+      "seqno": 27934527
+    },
+    "service": {
+      "entropy": "qDDJW28BbfspgmJm4J3ED5Lg",
+      "hostname": "lucashuangdev.vercel.app",
+      "protocol": "https:"
+    },
+    "type": "web_service_binding",
+    "version": 2
+  },
+  "client": {
+    "name": "keybase.io go client",
+    "version": "6.6.3"
+  },
+  "ctime": 1797302760,
+  "expire_in": 504576000,
+  "prev": "fed8d9f42d912aba1ad149bea4d75a3a840a2022007d06c304ad514348d22eb2",
+  "seqno": 6,
+  "tag": "signature"
+}
+
+which yields the signature:
+
+hKRib2R5hqhkZXRhY2hlZMOpaGFzaF90eXBlCqNrZXnEIwEgjMms6hsrPXP2AwQtbaWUSaYOq/C4WPs7uRznYJNd/QYKp3BheWxvYWTESpcCBsQg/tjZ9C2RKroa0Um+pNdaOoQKICIAfQbDBK1RQ0jSLrLEICTqSGZcGah57OHtRva9xoM5cnXcNArptlTg/mB1It8kAgHCo3NpZ8RA4HhBjt71+KFA+k/+PQV0vdAG282jWzL4/O/wFWvvA/JEXHmwzu7jrIcM7lIa/O5MZZfld7+Tyh74/YZIQqooDahzaWdfdHlwZSCkaGFzaIKkdHlwZQildmFsdWXEIIYxnShra0k01212ISsF5kHNLiNWBvzLlDUW3rpf+zPoo3RhZ80CAqd2ZXJzaW9uAQ==
+
+And finally, I am proving ownership of this host by posting or
+appending to this document.
+
+View my publicly-auditable identity here: https://keybase.io/lhuang16
+
+==================================================================
