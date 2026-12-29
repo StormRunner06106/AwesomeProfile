@@ -25,7 +25,7 @@ function run(temporary, args = []) {
   return spawnSync(process.execPath, [generator, '--output', path.join(temporary, 'output'), ...args], { cwd: temporary, encoding: 'utf8', windowsHide: true });
 }
 
-test('generates detailed experience, seven brief projects, and contact links', (t) => {
+test('generates detailed experience, selected projects, and contact links', (t) => {
   const temporary = workspace(t);
   const projectsPath = path.join(directory, '../json/data.json');
   const sourceBefore = readFileSync(projectsPath, 'utf8');
@@ -39,9 +39,15 @@ test('generates detailed experience, seven brief projects, and contact links', (
   assert.match(markdown, /Equity Funding Source/);
   assert.match(markdown, /IIPM\.ie/);
   for (const name of ['Upwork', 'RemotePeople', 'HeyMax', 'Portcast']) assert.ok(markdown.includes(name));
-  for (const project of JSON.parse(sourceBefore).Projects) assert.ok(markdown.includes(project.title), `Missing ${project.title}`);
+  const { Projects } = JSON.parse(sourceBefore);
+  const selectedSlugs = context.resume.projects.map(({ slug }) => slug);
+  for (const slug of selectedSlugs) {
+    const project = Projects.find((entry) => entry.slug === slug);
+    assert.ok(project, `Unknown project slug: ${slug}`);
+    assert.ok(markdown.includes(project.title), `Missing ${project.title}`);
+  }
   assert.equal((html.match(/data-experience=/g) || []).length, 6);
-  assert.equal((html.match(/data-project=/g) || []).length, 7);
+  assert.deepEqual([...html.matchAll(/data-project="([^"]+)"/g)].map((match) => match[1]), selectedSlugs);
   assert.match(html, /href="mailto:stormrunner06106@gmail\.com"/);
   assert.match(html, /href="https:\/\/lucas\.my\.id\/">Portfolio: https:\/\/lucas\.my\.id/);
   assert.doesNotMatch(markdown, /Draft experience|Elara AI|KK Stock|University IT Club|Lucas Taylor/);

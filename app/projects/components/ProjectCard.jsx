@@ -8,9 +8,9 @@ export default function ProjectCard({ project, index, activeCategory }) {
 		<>
 			{(activeCategory === "all" ||
 				project.category.includes(Number(activeCategory))) && (
-				<Link href={"projects/" + project.slug} key={index}>
+				<Link href={"projects/" + project.slug} key={index} className="mb-5 flex">
 					<motion.div
-						className="z-10 relative flex justify-center items-start flex-col mb-5 md:px-10 w-full h-auto bg-soft-strong group/tes py-20 px-5 md:py-2 aspect-video "
+						className="z-10 relative flex justify-center items-start flex-col lg:px-10 w-full h-auto bg-soft-strong group/tes py-20 px-5 md:pt-12 md:pb-4 aspect-video"
 						initial={{
 							opacity: 0,
 							x: -200,
@@ -24,7 +24,7 @@ export default function ProjectCard({ project, index, activeCategory }) {
 						}}>
 						<Image
 							src={project.thumbnail}
-							alt="Lucas"
+							alt=""
 							layout="fill"
 							objectFit="cover"
 							className="bg-slate-950 opacity-10  group-hover/tes:opacity-100 transition-all ease duration-500"

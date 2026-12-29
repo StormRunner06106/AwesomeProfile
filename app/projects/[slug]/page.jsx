@@ -145,7 +145,7 @@ function Page(props) {
 										href={data.preview}
 										target="_blank"
 										rel="noopener noreferrer">
-										Preview{" "}
+										{data.previewLabel || "Preview"}{" "}
 										<FontAwesomeIcon
 											icon={faArrowUpRightFromSquare}
 											className="ml-3"
@@ -198,7 +198,7 @@ function Page(props) {
 						<Image
 							key={index}
 							src={image}
-							alt={`Project Image ${index + 1}`}
+							alt={data.imageAlts?.[index] || `${data.title} screenshot ${index + 1}`}
 							className="mb-5 h-auto max-h-screen max-w-7xl mx-auto"
 							width={1920}
 							height={1080}

@@ -2,6 +2,45 @@
   "Projects": [
     {
       "show": true,
+      "title": "Skystrike (Webplane)",
+      "desc": [
+        "I built a 3D browser game where you launch from a carrier, escort a bomber, and race back to defend the ship.",
+        "I used Three.js and WebGL 2 to render the landscape on the GPU. The game streams terrain in a circle around the aircraft, so a sharp turn brings the valley behind you back into view without gaps.",
+        "I wrote the enemy pilots' decision logic in Rust and compiled it to WebAssembly so solo missions work offline. If you duck behind a ridge, the pilots lose sight of you and search near your last known position. In multiplayer, a Rust server relays pilot inputs and flight updates over WebSockets."
+      ],
+      "year": "2026",
+      "preview": "https://stormrunner06106.github.io/Webplane/",
+      "previewLabel": "Play Skystrike",
+      "code": [
+        {
+          "label": "Webplane",
+          "url": "https://github.com/StormRunner06106/Webplane"
+        }
+      ],
+      "thumbnail": "/image/projects/web/webplane/thumbnail.jpg",
+      "images": [
+        "/image/projects/web/webplane/bank.jpg",
+        "/image/projects/web/webplane/cockpit.jpg",
+        "/image/projects/web/webplane/selection.jpg"
+      ],
+      "imageAlts": [
+        "A yellow propeller fighter banking over a river in Skystrike's alpine valley",
+        "Cockpit view with flight instruments and enemy markers ahead",
+        "Skystrike's bomber escort setup with a choice of propeller fighter or jet"
+      ],
+      "tech": [
+        "Rust",
+        "Three.js",
+        "WebGL 2 (GPU)",
+        "WebAssembly",
+        "WebSockets",
+        "Terrain Streaming"
+      ],
+      "slug": "webplane",
+      "category": [1]
+    },
+    {
+      "show": true,
       "title": "James Furniture",
       "desc": [
         "In 2015, I designed and developed the James Furniture e-commerce website using WordPress, creating a fully functional online store for the client. Leveraging WooCommerce as the core platform, I implemented product catalogs, secure payment gateways, and an intuitive checkout process to ensure a seamless customer experience. The responsive design adapted flawlessly across desktop and mobile devices, while performance optimization techniques like caching and image compression improved loading speeds.",

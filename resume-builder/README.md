@@ -34,7 +34,7 @@ Without `--pdf`, only HTML, Markdown, and review notes are generated. If no brow
 - `context.json` → `profile`: name, title, location, email, portfolio website, and GitHub.
 - `context.json` → `resume`: the short profile, grouped skills, selected experience IDs, and brief project summaries referenced by `slug`. Experience bullets come directly from `json/experience.json`, keeping them in sync with the About page. Add optional `resume.education` entries with `institution`, `qualification`, and `dates` when ready.
 - `../json/experience.json`: career entries shared by the website and resume. Upwork appears directly above Freelancer.com. Each entry has `id`, `company`, `industry`, `position`, `startDate`, `endDate`, `type`, `location`, `description`, `highlights`, and `skills`. Portfolio cards show the role, company, and short description; Expand opens a modal with the full details, including industry. The resume keeps the detailed experience bullets and industry.
-- `../json/data.json`: all seven portfolio projects with their full descriptions. The resume reads titles, dates, and links from here and uses the short summaries under `resume.projects`.
+- `../json/data.json` contains the full portfolio. The resume uses titles, dates, and links from this file for the projects selected in `resume.projects`.
 
 The other context fields retain longer background for future editing. They are not copied into the resume. Review notes stay in `review-notes.txt`; the resume contains no editing instructions or company research. The generator does not change project records.
 
